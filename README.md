@@ -1,6 +1,6 @@
-=============================================================================
+============================================================================
 # BSNES Healthcare Network Capstone Project
-=============================================================================
+============================================================================
 
 
 This repository contains the complete network architecture engineering, configuration files, and verification documentation for a resilient, multi-site enterprise healthcare network infrastructure. The architecture delivers strict data plane isolation, core routing redundancy, secure inter-site communication, and public-facing service availability tailored to medical compliance and clinical workloads.
@@ -168,7 +168,7 @@ python -m scripts.test_isolation --rules PH7_REDO_cannot_configure_DHCP_for_gues
 ---
 
 
-=============================================================================
+============================================================================
 ## 🚀 CI/CD Staging Section (Jenkins Integration)
 =============================================================================
 
